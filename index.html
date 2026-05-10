@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShoPperZ is a curated online department store for fashion, electronics, home essentials, beauty, fitness and travel products.">
+  <title>ShoPperZ - Curated Online Department Store</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://unpkg.com/ionicons@4.5.10-0/dist/css/ionicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo"><a href="#home">ShoPperZ</a></div>
+    
+    <div class="menu">
+      <a href="javascript:void(0)" class="close-menu">
+        <ion-icon name="close" class="close"></ion-icon>
+      </a>
+      <ul>
+        <li><a href="#home" class="under">HOME</a></li>
+        <li><a href="#shop" class="under">SHOP</a></li>
+        <li><a href="#collections" class="under">COLLECTIONS</a></li>
+        <li><a href="#products" class="under">PRODUCTS</a></li>
+        <li><a href="#about" class="under">ABOUT US</a></li>
+        <li><a href="#contact" class="under">CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="search-container">
+      <input type="text" placeholder="Search products..." id="searchInput" class="search-input">
+      <button class="search-btn">
+        <ion-icon name="search" class="search-icon"></ion-icon>
+      </button>
+    </div>
+
+    <div class="nav-links">
+      <ul>
+        <li><a href="#home" class="nav-link">HOME</a></li>
+        <li><a href="#shop" class="nav-link">SHOP</a></li>
+        <li><a href="#collections" class="nav-link">COLLECTIONS</a></li>
+        <li><a href="#products" class="nav-link">PRODUCTS</a></li>
+        <li><a href="#about" class="nav-link">ABOUT US</a></li>
+        <li><a href="#contact" class="nav-link">CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="header-actions">
+      <button class="menu-toggle">
+        <ion-icon name="menu" class="ham"></ion-icon>
+      </button>
+      <button class="cart-btn" id="cartBtn">
+        <ion-icon name="bag"></ion-icon>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+  <!-- HERO SECTION with Image Slider -->
+  <section id="home" class="hero">
+    <div class="img-slider-container">
+      <div class="img-slider">
+        <img src="https://images.pexels.com/photos/6347888/pexels-photo-6347888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" alt="Fashion Collection" class="img">
+        <img src="https://images.pexels.com/photos/3962294/pexels-photo-3962294.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" alt="Summer Collection" class="img">
+        <img src="https://images.pexels.com/photos/2292953/pexels-photo-2292953.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500" alt="Electronics" class="img">
+        <img src="https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" alt="Home & Living" class="img">
+        <img src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" alt="Beauty & Lifestyle" class="img">
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+    
+    <div class="hero-content">
+      <span class="hero-kicker">Spring edit now live</span>
+      <h1>Everyday essentials, curated like a premium store.</h1>
+      <p>Shop verified fashion, smart tech, home upgrades and travel gear with fast dispatch and simple returns.</p>
+      <div class="hero-actions">
+        <a href="#products" class="cta-btn">Shop New Arrivals</a>
+        <a href="#collections" class="secondary-btn">Explore Collections</a>
+      </div>
+      <div class="hero-metrics" aria-label="Store highlights">
+        <span><strong>75+</strong> products</span>
+        <span><strong>4.7/5</strong> average rating</span>
+        <span><strong>2-day</strong> dispatch</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar" aria-label="Shopping benefits">
+    <div class="trust-item">
+      <ion-icon name="cube"></ion-icon>
+      <span>Free delivery above $75</span>
+    </div>
+    <div class="trust-item">
+      <ion-icon name="card"></ion-icon>
+      <span>Encrypted checkout</span>
+    </div>
+    <div class="trust-item">
+      <ion-icon name="refresh"></ion-icon>
+      <span>30-day returns</span>
+    </div>
+    <div class="trust-item">
+      <ion-icon name="headset"></ion-icon>
+      <span>Live support all week</span>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS SECTION -->
+  <section id="collections" class="collections-section">
+    <div class="section-heading">
+      <span class="eyebrow">Shop by lifestyle</span>
+      <h2>Featured Collections</h2>
+      <p>Fresh edits for workdays, weekends, home refreshes and smart gifting.</p>
+    </div>
+    <div class="collection-grid">
+      <a href="#products" class="collection-card" data-category-link="fashion">
+        <img src="https://images.pexels.com/photos/7679720/pexels-photo-7679720.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Model wearing premium fashion collection">
+        <div>
+          <span>Fashion Studio</span>
+          <strong>Modern fits and polished layers</strong>
+        </div>
+      </a>
+      <a href="#products" class="collection-card" data-category-link="electronics">
+        <img src="https://images.pexels.com/photos/5081399/pexels-photo-5081399.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Premium headphones and smart devices">
+        <div>
+          <span>Connected Tech</span>
+          <strong>Devices for work, gaming and travel</strong>
+        </div>
+      </a>
+      <a href="#products" class="collection-card" data-category-link="home">
+        <img src="https://images.pexels.com/photos/5824883/pexels-photo-5824883.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Stylish living room with home products">
+        <div>
+          <span>Home Upgrade</span>
+          <strong>Comfort, kitchen and decor essentials</strong>
+        </div>
+      </a>
+      <a href="#products" class="collection-card" data-category-link="beauty">
+        <img src="https://images.pexels.com/photos/3373746/pexels-photo-3373746.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Beauty products arranged professionally">
+        <div>
+          <span>Beauty Counter</span>
+          <strong>Skincare, grooming and wellness staples</strong>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FILTER SECTION -->
+  <section id="shop" class="filter-section">
+    <div class="filter-container">
+      <h2>Browse Products</h2>
+      <div class="filter-controls">
+        <div class="category-filter">
+          <label for="categorySelect">Category:</label>
+          <select id="categorySelect">
+            <option value="">All Categories</option>
+            <option value="fashion">Fashion</option>
+            <option value="electronics">Electronics</option>
+            <option value="home">Home & Living</option>
+            <option value="accessories">Accessories</option>
+            <option value="beauty">Beauty</option>
+            <option value="fitness">Fitness</option>
+          </select>
+        </div>
+        
+        <div class="price-filter">
+          <label for="priceRange">Max Price: $<span id="priceValue">2000</span></label>
+          <input type="range" id="priceRange" min="0" max="2000" value="2000" class="price-slider">
+        </div>
+
+        <div class="category-filter">
+          <label for="sortSelect">Sort:</label>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+
+        <button class="reset-filter-btn" id="resetFilter">Reset Filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="products-heading">
+        <div>
+          <span class="eyebrow">Curated catalog</span>
+          <h2>Popular Right Now</h2>
+        </div>
+        <p id="resultCount">Showing all products</p>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be dynamically loaded here -->
+      </div>
+      <div class="no-products" id="noProducts" style="display:none;">
+        <p>No products found matching your filters.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CART MODAL -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h2>Shopping Cart</h2>
+        <button class="close-cart" id="closeCart">
+          <ion-icon name="close"></ion-icon>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+      <div class="cart-summary" id="cartSummary" style="display:none;">
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping:</span>
+          <span id="shipping">$5.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total:</span>
+          <span id="total">$0.00</span>
+        </div>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn" style="display:none;">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="about-content">
+      <h2>About ShoPperZ</h2>
+      <p>We source practical products from trusted suppliers, check every listing for clear specifications, and design the shopping flow around confident decisions instead of clutter.</p>
+      <div class="features">
+        <div class="feature">
+          <ion-icon name="checkmark-circle"></ion-icon>
+          <h3>Free Shipping</h3>
+          <p>On orders over $75</p>
+        </div>
+        <div class="feature">
+          <ion-icon name="shield"></ion-icon>
+          <h3>Secure Payment</h3>
+          <p>100% safe transactions</p>
+        </div>
+        <div class="feature">
+          <ion-icon name="refresh"></ion-icon>
+          <h3>Easy Returns</h3>
+          <p>30-day money-back guarantee</p>
+        </div>
+        <div class="feature">
+          <ion-icon name="headset"></ion-icon>
+          <h3>24/7 Support</h3>
+          <p>Dedicated customer service</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="contact-content">
+      <h2>Get In Touch</h2>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER SECTION -->
+  <section class="newsletter-section">
+    <div class="newsletter-content">
+      <div>
+        <span class="eyebrow">Members get first access</span>
+        <h2>New drops, private offers, no spam.</h2>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-section">
+        <h3>ShoPperZ</h3>
+        <p>Your trusted online shopping destination</p>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Track Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-media">
+          <a href="#" title="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#" title="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" title="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+          <a href="#" title="YouTube"><ion-icon name="logo-youtube"></ion-icon></a>
+          <a href="#" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 ShoPperZ. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <!-- Cart Notification -->
+  <div class="notification" id="notification"></div>
+
+  <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+  <script src="./work.js"></script>
+</body>
+
+</html>
